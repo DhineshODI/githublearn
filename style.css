@@ -1,22 +1,8 @@
 body {
-  background-color: aqua;
+    background-color: white;
+    color: black;
 }
 
 h1 {
-  color: aliceblue;
-}
-
-
-
-h2 {
-    color: red;
-}
-
-
-.dhinesh {
-    color: pink;
-}
-
-.bharathi {
-    color: orange;
+    font-size: 30px;
 }

@@ -1,4 +1,5 @@
-const add = addEventListener;
+const btn = document.getElementById("btn");
 
-
-const bharathi = encodeURI
+btn.addEventListener("click", () => {
+    alert("Hello World");
+});
