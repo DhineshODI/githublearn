@@ -1,8 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: black;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background: #fff;
+    padding: 20px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: #142d4e;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #222;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background: #e9eef5;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #d18b36;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.primary-btn {
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: #142d4e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.properties {
+    padding: 80px 0;
+}
+
+.properties h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.property-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.property-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.property-card h3 {
+    margin: 15px 0;
+}
+
+.property-card span {
+    display: block;
+    margin: 15px 0;
+    color: #d18b36;
+    font-weight: bold;
+}
+
+.view-btn {
+    padding: 12px 20px;
+    background: #142d4e;
+    color: white;
+    border: none;
+}
+
+.contact {
+    padding: 80px 0;
+    background: #f4f5f7;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.contact textarea {
+    min-height: 120px;
+}
+
+.contact button {
+    padding: 15px;
+    background: #142d4e;
+    color: white;
+    border: none;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #142d4e;
     color: white;
 }
 
-h1 {
-    font-size: 40px;
+@media (max-width: 768px) {
+    .navigation {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .property-grid {
+        grid-template-columns: 1fr;
+    }
 }
